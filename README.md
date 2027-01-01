@@ -63,4 +63,4 @@ La aplicación se abre en `http://localhost:9002`.
 
 ## Autor
 
-Alessandro Atilano Hernández · [GitHub](https://github.com/Aless0307)
+Alessandro Atilano Hernández · 2025 · [GitHub](https://github.com/Aless0307)
