@@ -24,7 +24,6 @@ import {
   FormMessage,
 } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
-import { Separator } from './ui/separator';
 
 interface TransactionValidationProps {
   donation: Donation; // The specific donation being validated/rated
@@ -154,7 +153,6 @@ const TransactionValidation: FC<TransactionValidationProps> = ({ donation, role,
   const [isRated, setIsRated] = useState(!!donation.qualityRating);
 
   const handleValidationSubmit = async (code: string) => {
-      console.log(`Validando donación ${donation.id} con código: ${code}`);
       // Simulate API call
       await new Promise(resolve => setTimeout(resolve, 1000));
       const success = donation.validationCode && code.toUpperCase() === donation.validationCode.toUpperCase(); // Mock validation logic using actual code
@@ -176,7 +174,6 @@ const TransactionValidation: FC<TransactionValidationProps> = ({ donation, role,
   };
 
    const handleRatingSubmit = async (rating: number) => {
-      console.log(`Calificando donación ${donation.id} con: ${rating} estrellas`);
       // Simulate API call
       await new Promise(resolve => setTimeout(resolve, 1000));
       setIsRated(true);
@@ -218,9 +215,6 @@ const TransactionValidation: FC<TransactionValidationProps> = ({ donation, role,
             )}
           </div>
         )}
-
-         {/* Separator between sections if both might appear (though unlikely in same view) */}
-        {role === 'business' && role === 'organization' && <Separator />}
 
         {/* Organization View: Rate Donation */}
         {role === 'organization' && (

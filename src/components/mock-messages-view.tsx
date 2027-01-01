@@ -19,7 +19,7 @@ import type { Donation, Message } from '@/types/donation'; // Import types
 const fetchMockMessageThreads = (role: 'business' | 'organization'): Donation[] => {
   // Reuse donation generation logic but ensure some have messages
   const mockData = Array.from({ length: 5 }, (_, i) => {
-     const status = i % 2 === 0 ? 'claimed' : 'delivered'; // Alternate claimed/delivered
+     const status: Donation['status'] = i % 2 === 0 ? 'claimed' : 'delivered'; // Alternate claimed/delivered
      const donationId = `msg-thread-${i + 1}`;
      const baseDate = new Date();
      const postedDate = new Date(baseDate.getTime() - 86400000 * (i + 3)); // Posted 3-7 days ago

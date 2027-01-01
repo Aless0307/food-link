@@ -1,6 +1,5 @@
 
 // src/app/donations/[id]/page.tsx
-import type { FC } from 'react';
 import Header from '@/components/header';
 import DonationDetailView from '@/components/donation-detail-view';
 import type { Donation, Message } from '@/types/donation'; // Assuming Donation type exists
@@ -199,11 +198,11 @@ const fetchMockDonationById = (id: string): Donation | null => {
 
 
 interface DonationPageProps {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }
 
-const DonationPage: FC<DonationPageProps> = ({ params }) => {
-  const donationId = params.id;
+const DonationPage = async ({ params }: DonationPageProps) => {
+  const { id: donationId } = await params;
   // Fetch donation data using the updated function
   const donation = fetchMockDonationById(donationId);
 
