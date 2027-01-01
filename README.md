@@ -8,7 +8,7 @@
 <img src="docs/tec/tailwind.svg" height="36" alt="Tailwind">
 </p>
 
-[![Pruebas](https://github.com/Aless0307/food-link/actions/workflows/pruebas.yml/badge.svg)](https://github.com/Aless0307/food-link/actions/workflows/pruebas.yml)
+[![Compilación](https://github.com/Aless0307/food-link/actions/workflows/compilacion.yml/badge.svg)](https://github.com/Aless0307/food-link/actions/workflows/compilacion.yml)
 
 ## Descripción
 
