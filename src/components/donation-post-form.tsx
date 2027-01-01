@@ -92,7 +92,6 @@ const DonationPostForm: FC<DonationPostFormProps> = ({}) => {
         ...values,
         pricePerUnit: values.isFree ? undefined : values.pricePerUnit, // Ensure price is undefined if free
     };
-    console.log("Publicando donación:", finalValues);
     await new Promise(resolve => setTimeout(resolve, 1500)); // Simulate delay
 
     // Display success toast

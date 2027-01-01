@@ -81,7 +81,6 @@ const DonationDetailView: FC<DonationDetailViewProps> = ({ donation, role }) => 
         setNewMessage('');
 
         // TODO: In a real app, send this message to the backend
-        console.log("Mensaje enviado (simulado):", messageToSend);
     };
 
     const getSenderAvatar = (sender: Message['sender']) => {

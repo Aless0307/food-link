@@ -87,7 +87,6 @@ const DonateToFoodlinkSection: FC<DonateToFoodlinkSectionProps> = ({}) => {
       duration: 7000,
     });
 
-    console.log(`Simulated ${donationType} donation of MXN$${amountToDonate.toFixed(2)} (Anonymous: ${isAnonymous}, Payment: ${paymentMethod}) complete.`);
     // Reset states
     setDonationType(null);
     setCustomAmount('');

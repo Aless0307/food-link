@@ -331,7 +331,6 @@ const DonationList: FC<DonationListProps> = ({ listType = 'available', role, cla
 
   useEffect(() => {
     setIsLoading(true);
-    console.log(`Buscando donaciones por tipo: ${listType}, rol: ${role}`);
     // Simulate data fetching delay
     const timer = setTimeout(() => {
       try {
@@ -383,7 +382,6 @@ const DonationList: FC<DonationListProps> = ({ listType = 'available', role, cla
   }, [listType, role]);
 
    const handleClaim = (donationId: string, quantityToClaim: number) => {
-    console.log(`Reclamando ${quantityToClaim} unidades de la donación ${donationId}`);
 
     // Find the donation being claimed
     const claimedDonation = donations.find(d => d.id === donationId);
